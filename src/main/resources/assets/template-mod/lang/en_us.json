@@ -1,0 +1,10 @@
+{
+  "text.config.bilingual.title": "Bilingual Config",
+  "command.bilingual.set": "Secondary language set to: %s",
+  "command.bilingual.current": "Current secondary language: %s",
+  "command.bilingual.toggle": "Bilingual display is now %s",
+  "command.bilingual.enabled": "enabled",
+  "command.bilingual.disabled": "disabled",
+  "key.template-mod.open_language": "Open Language Selector",
+  "key.category.template-mod": "Bilingual Mod"
+}

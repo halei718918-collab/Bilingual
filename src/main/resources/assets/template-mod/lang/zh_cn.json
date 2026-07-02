@@ -1,0 +1,10 @@
+{
+  "text.config.bilingual.title": "双语配置",
+  "command.bilingual.set": "副语言已设置为：%s",
+  "command.bilingual.current": "当前副语言：%s",
+  "command.bilingual.toggle": "双语显示现已%s",
+  "command.bilingual.enabled": "启用",
+  "command.bilingual.disabled": "禁用",
+  "key.template-mod.open_language": "打开语言选择",
+  "key.category.template-mod": "双语模组"
+}

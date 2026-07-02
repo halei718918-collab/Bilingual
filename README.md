@@ -35,3 +35,51 @@ Minecraft 1.21.1 Fabric 模组，在游戏内同时显示两种语言的物品�
 - Fabric API
 - Fabric Language Kotlin
 - Java >= 21
+
+---
+
+# Bilingual (Dual Language Mod)
+
+A Minecraft 1.21.1 Fabric mod that displays item names in two languages simultaneously within the game, facilitating bilingual learning and comparison.
+
+## Features
+
+- **Bilingual Item Display** — Simultaneously display both primary and secondary language names in hotbar selection, item tooltips, and boss health bars
+- **Flexible Language Selection** — Set any secondary language via commands (e.g., `en_us`, `zh_cn`, `ja_jp`), supporting all mod and vanilla translation files
+- **Toggle On/Off** — Enable or disable bilingual display with a single command
+- **Automatic Fallback** — If the selected secondary language lacks translation files, automatically falls back to a compatible language
+- **Language Selector GUI** — Press V key to open a vanilla-like language selection interface with visual borders for primary (blue) and secondary (yellow) languages
+
+## Commands
+
+```
+/bilingual toggle              # Toggle bilingual display
+/bilingual language <language code>   # Set secondary language (e.g., en_us, zh_cn)
+/bilingual language              # View current secondary language
+```
+
+## Language Selector
+
+Press **V** key to open the language selection interface:
+- **Ctrl + Click** → Select primary language (vanilla behavior)
+- **Shift + Click** → Set secondary language
+- **Plain Click** → No action (just plays click sound)
+
+## Configuration
+
+Configuration file located at `config/bilingual.json`:
+
+```json
+{
+  "secondaryLanguage": "zh_cn",
+  "enabled": true
+}
+```
+
+## Requirements
+
+- Minecraft 1.21.1
+- Fabric Loader >= 0.19.3
+- Fabric API
+- Fabric Language Kotlin
+- Java >= 21

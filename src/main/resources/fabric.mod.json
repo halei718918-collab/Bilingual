@@ -3,13 +3,13 @@
 	"id": "template-mod",
 	"version": "${version}",
 	"name": "Template Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Bilingual item names for Minecraft - display two languages simultaneously in hotbar, tooltips, and boss bars.",
 	"authors": [
-		"Me!"
+		"halei"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/halei718918-collab/Bilingual",
+		"sources": "https://github.com/halei718918-collab/Bilingual"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/template-mod/icon.png",

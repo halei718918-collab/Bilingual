@@ -28,6 +28,8 @@ object BilingualTooltipHandler {
                 val style = original.style
                 val primaryName = original.string
 
+                if (primaryName == secondaryName) return@ItemTooltipCallback
+
                 mutableLines[0] = Component.literal("")
                     .append(Component.literal(primaryName).withStyle(style))
                     .append(Component.literal("  "))

@@ -33,6 +33,8 @@ public class HotbarBilingualMixin {
         String secondaryName = BilingualLanguageHandler.INSTANCE.getTranslation(descId);
         if (secondaryName == null || secondaryName.isEmpty() || secondaryName.equals(descId)) return original;
 
+        if (original.getString().equals(secondaryName)) return original;
+
         return Component.literal("")
                 .append(original)
                 .append(Component.literal("  "))

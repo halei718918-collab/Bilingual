@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "template-mod",
+	"id": "bilingual",
 	"version": "${version}",
-	"name": "Template Mod",
+	"name": "Bilingual",
 	"description": "Bilingual item names for Minecraft - display two languages simultaneously in hotbar, tooltips, and boss bars.",
 	"authors": [
 		"halei"
@@ -11,8 +11,8 @@
 		"homepage": "https://github.com/halei718918-collab/Bilingual",
 		"sources": "https://github.com/halei718918-collab/Bilingual"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/template-mod/icon.png",
+	"license": "Apache-2.0",
+	"icon": "assets/bilingual/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
@@ -29,9 +29,9 @@
 		]
 	},
 	"mixins": [
-		"template-mod.mixins.json",
+		"bilingual.mixins.json",
 		{
-			"config": "template-mod.client.mixins.json",
+			"config": "bilingual.client.mixins.json",
 			"environment": "client"
 		}
 	],

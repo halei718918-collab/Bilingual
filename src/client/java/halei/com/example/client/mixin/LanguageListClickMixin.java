@@ -20,16 +20,23 @@ import java.util.List;
  * - Shift+Click → cancel vanilla, set secondary via config, update selection via reflection
  * - Plain click → cancel vanilla, just play sound (no language change)
  */
-@Mixin(AbstractSelectionList.class)
+@Mixin(targets = "net.minecraft.client.gui.components.AbstractContainerEventHandler")
 public class LanguageListClickMixin {
+
+    @Unique
+    private boolean bilingual$processing = false;
 
     @Inject(method = "mouseClicked", at = @At("HEAD"), cancellable = true)
     private void onLanguageListClick(double mouseX, double mouseY, int button,
                                      CallbackInfoReturnable<Boolean> cir) {
-        if (button != 0) return;
-        if (!this.getClass().getName().contains("LanguageSelectionList")) return;
-
+        if (!((Object) this instanceof AbstractSelectionList)) return;
         List<?> entries = ((AbstractSelectionList<?>) (Object) this).children();
+        if (entries.isEmpty() || !(entries.get(0) instanceof LanguageEntryAccessor)) return;
+        if (button != 0) return;
+        if (bilingual$processing) return;
+        bilingual$processing = true;
+        try {
+
         for (int i = 0; i < entries.size(); i++) {
             int top = getRowTop(i);
             int bottom = getRowBottom(i);
@@ -67,6 +74,9 @@ public class LanguageListClickMixin {
                     return;
                 }
             }
+        }
+        } finally {
+            bilingual$processing = false;
         }
     }
 

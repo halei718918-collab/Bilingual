@@ -34,7 +34,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"template-mod" {
+		"bilingual" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}
@@ -77,6 +77,7 @@ java {
 }
 
 jar {
+	archiveBaseName = 'bilingual'
 	def projectName = project.name
 	inputs.property "projectName", projectName
 

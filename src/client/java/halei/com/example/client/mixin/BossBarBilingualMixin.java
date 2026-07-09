@@ -37,6 +37,7 @@ public class BossBarBilingualMixin {
 
         Font font = Minecraft.getInstance().font;
         String primaryName = name.getString();
+        if (primaryName.equals(secondaryName)) return;
         // Draw the secondary name right after the primary, at the same y level
         guiGraphics.drawString(font, Component.literal("  " + secondaryName),
                 x + 91 + font.width(primaryName) / 2 + 4, y - 10, 0xFFFFFF, false);
